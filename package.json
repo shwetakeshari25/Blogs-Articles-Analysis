@@ -1,0 +1,12 @@
+{
+  "name": "ai-blog-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Blog Scraper, Editor, and Publishing Platform",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
